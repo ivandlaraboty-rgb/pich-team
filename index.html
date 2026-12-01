@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#f5eee4">
 <script>try{(function(){var t=localStorage.getItem('pich_theme');if(!localStorage.getItem('pich_theme_v2')&&t==='espresso')t=null;t=t||'latte';if(t!=='espresso')document.documentElement.setAttribute('data-theme',t);if(' latte parrot grid banana salon redline ios '.indexOf(' '+t+' ')>=0)document.documentElement.classList.add('light');})()}catch(e){}</script>
-<title>ПИЧ Команда</title>
+<title>Моя кофейня</title>
 <script>try{(function(){var h=location.hash||'';window.PICH_LAUNCH={search:location.search||'',hash:h};if(/(^#|&)WebAppData=/.test(h))document.write('<script src="https://st.max.ru/js/max-web-app.js"><\/script>');})()}catch(e){}</script>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>/* @vkontakte/vk-bridge 3.0.2 · MIT · https://github.com/VKCOM/vk-bridge */
@@ -851,6 +851,115 @@ html.mo-rm *,html.mo-rm *::before,html.mo-rm *::after{transition-property:opacit
   html:not(.mo-off) *,html:not(.mo-off) *::before,html:not(.mo-off) *::after{animation:none!important;transition-property:opacity,background-color,color,border-color!important;transition-duration:var(--d-fast)!important}
 }
 </style>
+<style id="st-css">
+.day.k0,.tbl td.k0,.st-ico.k0{background:var(--k-morning)}
+.day.k1,.tbl td.k1,.st-ico.k1{background:var(--k-evening)}
+.day.k2,.tbl td.k2,.st-ico.k2{background:var(--k-full)}
+.day.k3,.tbl td.k3,.st-ico.k3{background:var(--gold-bg)}
+.day.k4,.tbl td.k4,.st-ico.k4{background:var(--blue-bg)}
+.day.k5,.tbl td.k5,.st-ico.k5{background:var(--green-bg)}
+.day.k6,.tbl td.k6,.st-ico.k6{background:var(--purple-bg)}
+.day.k7,.tbl td.k7,.st-ico.k7{background:var(--red-bg)}
+.st-ico.custom{background:var(--k-custom)}
+.em-ico.st-ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;color:var(--text)}
+.em-ico.st-ico svg{width:22px;height:22px}
+.st-h{font-weight:900;margin:16px 0 4px}
+.st-list{display:flex;flex-direction:column}
+.st-list>.st-row+.st-row{border-top:1px solid var(--line)}
+.st-row{display:flex;gap:8px;align-items:center}
+.st-row>.li{flex:1;min-width:0;border:0}
+.st-row .li .main-t{min-width:0}
+.st-up{flex:none;width:44px;height:44px;border-radius:var(--r-md,14px);background:var(--panel2);border:var(--bw,2px) solid var(--ctl,var(--line));font-weight:900;font-size:18px;color:var(--text)}
+.st-up-x{visibility:hidden}
+.st-icons{grid-template-columns:repeat(5,minmax(0,1fr))}
+.st-icons button svg{width:26px;height:26px}
+.st-prev{margin-top:4px}
+.st-day{display:flex;gap:12px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
+.st-day b{min-width:62px}
+.st-day .end{margin-left:auto;font-weight:800;white-space:nowrap}
+.st-day.bad span{color:var(--red);font-weight:800}
+.st-time{max-width:160px}
+.chips.st-tpl{flex-wrap:wrap;overflow:visible}
+</style>
+<style id="gd-css">
+.gd-dots{display:flex;gap:6px;justify-content:center;margin:2px 0 12px}
+.gd-dots button{all:unset;width:8px;height:8px;border-radius:99px;background:var(--line);cursor:pointer;transition:width .25s,background .25s}
+.gd-dots button.was{background:var(--accent);opacity:.45}
+.gd-dots button.on{width:22px;background:var(--accent)}
+.gd-card{background:var(--panel2);border-radius:var(--r-lg,20px);padding:16px 16px 14px}
+.gd-card h2{font-size:21px;line-height:1.2;margin:10px 0 8px}
+.gd-card p{margin:0 0 10px;line-height:1.45}
+.gd-card p:last-child{margin-bottom:0}
+.gd-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--panel);border:var(--bw,2px) solid var(--line);color:var(--accent)}
+.gd-ico svg{width:26px;height:26px}
+.gd-ul,.gd-ol{margin:0 0 6px;padding-left:20px;line-height:1.45}
+.gd-ul li,.gd-ol li{margin:0 0 7px}
+.gd-show{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.gd-price{margin-top:12px;padding:12px;border-radius:var(--r-md,14px);background:var(--panel);border:var(--bw,2px) solid var(--line)}
+.gd-price>b{display:block;margin-bottom:4px}
+.gd-price p{margin:0 0 6px;font-size:14px;color:var(--muted)}
+.gd-pk{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}
+.gd-pp{flex:none;font-weight:900;white-space:nowrap}
+.gd-pk i{flex:none;width:24px;height:24px;border-radius:99px;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:13px;background:var(--accent);color:var(--on-accent,#fff)}
+.gd-pk b{display:block}
+.gd-pk small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+a.btn{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box}
+.gd-banner{position:relative;margin:0 0 14px;padding:14px 40px 14px 14px;border-radius:var(--r-lg,20px);background:var(--panel2);border:var(--bw,2px) solid var(--accent)}
+.gd-banner>b{display:block;font-size:16px}
+.gd-banner>small{display:block;color:var(--muted);margin-top:2px}
+.gd-banner .x{position:absolute;top:8px;right:8px}
+.gd-q{font-weight:900;font-size:17px}
+#gd-tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);width:min(92vw,460px);z-index:70;background:var(--panel);color:var(--text);border:var(--bw,2px) solid var(--accent);border-radius:var(--r-lg,20px);padding:12px 14px;box-shadow:0 12px 36px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+#gd-tip.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+#gd-tip p{margin:0 0 10px;line-height:1.4;font-size:14px}
+@keyframes gdSpot{0%{box-shadow:0 0 0 0 var(--accent)}40%{box-shadow:0 0 0 6px var(--accent)}100%{box-shadow:0 0 0 3px transparent}}
+.gd-spot{animation:gdSpot 1.2s ease-out 3;border-radius:var(--r-md,14px)}
+@media (prefers-reduced-motion:reduce){.gd-spot{animation:none;box-shadow:0 0 0 3px var(--accent)}}
+.gd-card .btn,.gd-show .btn,.gd-banner .btn,#gd-tip .btn,.gd-nav .btn{white-space:normal;text-align:center;line-height:1.2}
+.top .gear-btn.gd-q{width:38px;height:38px;font-size:19px;font-weight:900;color:var(--accent)}
+.gd-logo{position:relative;flex:none;display:block;line-height:0}
+.gd-logo .demo-tag{position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);margin:0;font-size:9px;line-height:13px;letter-spacing:.06em;padding:0 4px;box-shadow:0 0 0 2px var(--bg)}
+.gd-banner .row{margin-right:-26px}
+.gd-req textarea{width:100%;box-sizing:border-box;resize:none;font-size:15px;line-height:1.4}
+.gd-tier{position:relative;margin-top:12px;padding:12px;border-radius:var(--r-md,14px);background:var(--panel);border:var(--bw,2px) solid var(--line)}
+.gd-tier.hot{border-color:var(--accent);margin-top:20px}
+.gd-tier p{margin:6px 0;font-size:14px;line-height:1.4}
+.gd-th{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.gd-th>b{font-size:17px;line-height:1.2}
+.gd-sum{flex:none;text-align:right;font-weight:900;font-size:19px;line-height:1.1;white-space:nowrap}
+.gd-sum small{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-top:2px}
+.gd-tag{position:absolute;top:-11px;left:12px;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:900;background:var(--accent);color:var(--on-accent,#fff)}
+.gd-note{display:block;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.gd-price .gd-note{margin-top:6px}
+.gd-pos{margin-top:12px;padding:12px;border-radius:var(--r-md,14px);background:var(--panel);border:var(--bw,2px) solid var(--line)}
+.gd-pos>b{display:block}
+.gd-pr{margin-top:9px}
+.gd-pt{display:block;font-size:12.5px;line-height:1.3;color:var(--muted);margin-bottom:5px}
+.gd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.gd-chip{padding:4px 10px;border-radius:99px;font-size:13px;font-weight:700;line-height:1.25;background:var(--panel2);border:1px solid var(--line);white-space:nowrap}
+.gd-chip.on{background:var(--accent);color:var(--on-accent,#fff);border-color:transparent}
+.gd-pos .gd-note{margin-top:10px}
+.gd-looks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.gd-look{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:6px;cursor:pointer;min-width:0;padding:4px;border-radius:calc(var(--r-lg,18px) + 4px);border:2px solid transparent}
+.gd-look.on{border-color:var(--accent)}
+.gd-look:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gd-lk{display:flex;flex-direction:column;gap:6px;padding:8px;border-radius:var(--r,14px);background:var(--b);color:var(--t);font-family:var(--f,inherit);box-shadow:0 1px 0 rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.12);overflow:hidden;text-align:left}
+.gd-lkh{display:flex;align-items:center;gap:6px;min-width:0}
+.gd-lkh i{flex:none;width:20px;height:20px;border-radius:7px;display:grid;place-items:center;background:var(--a);color:var(--b)}
+.gd-lkh i svg{width:13px;height:13px}
+.gd-lkh b{font-size:12.5px;font-weight:800;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gd-lkc{display:flex;flex-direction:column;gap:2px;padding:7px;border-radius:calc(var(--r,14px) * .7);background:var(--p);min-width:0}
+.gd-lkc small{font-size:9.5px;opacity:.72;line-height:1.1}
+.gd-lkc b{font-size:13px;font-weight:800;line-height:1.15;white-space:nowrap}
+.gd-lkc em{font-style:normal;align-self:flex-start;margin-top:4px;padding:3px 8px;border-radius:var(--rb,99px);background:var(--a);color:var(--b);font-size:9.5px;font-weight:800;white-space:nowrap}
+.gd-lks{flex-direction:row;align-items:baseline;gap:5px;flex-wrap:wrap}
+.gd-lkcap{display:flex;flex-direction:column;padding:0 2px;min-width:0}
+.gd-lkcap b{font-size:13px;line-height:1.2}
+.gd-lkcap small{font-size:11.5px;color:var(--muted);line-height:1.25}
+html .top .ttl b{white-space:normal;text-overflow:clip;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.12;overflow-wrap:break-word}
+html .top .ttl.gd-long b{font-size:15px!important}
+@media (max-width:380px){.top .me-chip .n{display:none}.top .me-chip{padding-right:6px}}
+</style>
 </head>
 <body>
 <div id="app"><div id="scroll"><div class="wrap" id="main"></div></div><nav id="tabs"></nav></div>
@@ -1142,12 +1251,65 @@ var PICH_CORE = (function () {
   function weekOf(db) { var w = db && db.settings && db.settings.week; return w && w.length === 7 ? w : DEFAULT_WEEK; }
   function dayIndex(date) { var p = String(date).split('-'); return (new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay() + 6) % 7; }
   function dayHours(db, date) { return weekOf(db)[dayIndex(date)]; }
-  function presetTimes(db, kind, date) {
-    var d = dayHours(db, date);
-    if (kind === 'morning') return { from: d.open, to: d.split };
-    if (kind === 'evening') return { from: d.split, to: d.close };
-    if (kind === 'full') return { from: d.open, to: d.close };
+  // ---------- виды смен: сколько их, как называются, во сколько ----------
+  // Начало и конец — «open» / «split» / «close» (берутся из часов работы этого дня недели) или своё время «ЧЧ:ММ».
+  var SHIFT_ICONS = ['sun', 'moon', 'star', 'cup', 'spark', 'leaf', 'snow', 'heart', 'bread', 'clock'];
+  var SHIFT_MAX = 8;
+  var WD_ACC = ['понедельник', 'вторник', 'среду', 'четверг', 'пятницу', 'субботу', 'воскресенье'];
+  function defaultShiftTypes(db) {
+    var pr = (db && db.settings && db.settings.presets) || {};
+    return [
+      { id: 'morning', label: (pr.morning && pr.morning.label) || 'Утро', icon: 'sun', from: 'open', to: 'split', c: 0 },
+      { id: 'evening', label: (pr.evening && pr.evening.label) || 'Вечер', icon: 'moon', from: 'split', to: 'close', c: 1 },
+      { id: 'full', label: (pr.full && pr.full.label) || 'Фулл', icon: 'star', from: 'open', to: 'close', c: 2 }
+    ];
+  }
+  function shiftTypes(db) { var t = db && db.settings && db.settings.shiftTypes; return t && t.length ? t : defaultShiftTypes(db); }
+  function shiftType(db, kind) {
+    if (!kind || kind === 'custom') return null;
+    var l = shiftTypes(db);
+    for (var i = 0; i < l.length; i++) if (l[i].id === kind) return l[i];
     return null;
+  }
+  function anchorTime(a, d) { return a === 'open' ? d.open : a === 'split' ? d.split : a === 'close' ? d.close : a; }
+  function kindLabel(db, kind) { var t = shiftType(db, kind); return t ? t.label : 'Своё время'; }
+  function presetTimes(db, kind, date) {
+    var t = shiftType(db, kind); if (!t) return null;
+    var d = dayHours(db, date);
+    return { from: anchorTime(t.from, d), to: anchorTime(t.to, d) };
+  }
+  function okAnchor(a, end) { return isTime(a) || (end ? a === 'split' || a === 'close' : a === 'open' || a === 'split'); }
+  // Смена, привязанная к часам работы, в каждый день недели должна начинаться раньше, чем кончается.
+  // Обе границы — своё время: «до» раньше «с» значит смену через полночь.
+  function checkShiftTypes(list, week) {
+    list.forEach(function (t) {
+      if (isTime(t.from) && isTime(t.to)) return;
+      week.forEach(function (d, i) {
+        var f = anchorTime(t.from, d), e = anchorTime(t.to, d);
+        if (f >= e) fail('Смена «' + t.label + '» в ' + WD_ACC[i] + ' получается ' + f + '–' + e + ': конец раньше начала. Поправь время смены или часы работы.');
+      });
+    });
+  }
+  function normShiftTypes(db, list) {
+    if (!list || !list.length) fail('Нужен хотя бы один вид смены');
+    if (list.length > SHIFT_MAX) fail('Видов смен может быть не больше ' + SHIFT_MAX);
+    var used = {}, colors = {}, out = [];
+    list.forEach(function (t, i) {
+      t = t || {};
+      var label = str(t.label, 16);
+      if (!label) fail('Дай название смене №' + (i + 1));
+      if (!okAnchor(t.from, false) || !okAnchor(t.to, true)) fail('Проверь время смены «' + label + '»');
+      if (t.from === t.to) fail('У смены «' + label + '» совпадают начало и конец');
+      var id = String(t.id || '');
+      if (!/^[a-z0-9]{2,20}$/i.test(id) || id === 'custom' || used[id]) id = 't' + genId('').slice(-8);
+      used[id] = 1;
+      out.push({ id: id, label: label, icon: SHIFT_ICONS.indexOf(t.icon) >= 0 ? t.icon : 'clock', from: t.from, to: t.to, c: t.c });
+    });
+    // цвет закрепляется за видом смены и не меняется, когда соседние удаляют или переставляют
+    out.forEach(function (t) { var c = Math.floor(+t.c); if (c >= 0 && c < SHIFT_MAX && !colors[c]) colors[c] = 1; else t.c = -1; });
+    out.forEach(function (t) { if (t.c >= 0) { t.c = Math.floor(+t.c); return; } for (var c = 0; c < SHIFT_MAX; c++) if (!colors[c]) { colors[c] = 1; t.c = c; return; } t.c = 0; });
+    checkShiftTypes(out, weekOf(db));
+    return out;
   }
   function extraMins(db) {
     var s = (db && db.settings) || {};
@@ -1842,7 +2004,7 @@ var PICH_CORE = (function () {
     });
     (db.shifts || []).forEach(function (sh) {
       var d = dayHours(db, sh.date);
-      if (sh.kind !== 'custom') { var t = presetTimes(db, sh.kind, sh.date); sh.from = t.from; sh.to = t.to; return; }
+      if (sh.kind !== 'custom') { var t = presetTimes(db, sh.kind, sh.date); if (t) { sh.from = t.from; sh.to = t.to; return; } sh.kind = 'custom'; }
       if (sh.to === '21:00') sh.to = d.close;
       if (sh.from === d.open && sh.to === d.close) sh.kind = 'full';
     });
@@ -2421,7 +2583,7 @@ var PICH_CORE = (function () {
     if (!isDate(x.date)) fail('Неверная дата');
     if (old) canEditShift(db, me, old.staffId, monthOf(old.date));
     canEditShift(db, me, staffId, monthOf(x.date));
-    var kind = KINDS.indexOf(x.kind) >= 0 ? x.kind : 'custom';
+    var kind = shiftType(db, x.kind) ? x.kind : 'custom';
     var preset = presetTimes(db, kind, x.date);
     var from = isTime(x.from) ? x.from : (preset ? preset.from : '');
     var to = isTime(x.to) ? x.to : (preset ? preset.to : '');
@@ -3200,20 +3362,32 @@ var PICH_CORE = (function () {
   A['settings.save'] = function (db, me, p) {
     needAdmin(me);
     var x = p.settings || {}, s = db.settings;
-    if (x.cafeName !== undefined) s.cafeName = str(x.cafeName, 30) || 'ПИЧ';
+    if (x.cafeName !== undefined) s.cafeName = str(x.cafeName, 30) || 'Моя кофейня';
     if (x.presets) ['morning', 'evening', 'full'].forEach(function (k) {
       var v = x.presets[k]; if (!v) return;
       s.presets[k] = { label: str(v.label, 12) || (s.presets[k] && s.presets[k].label) || DEFAULT_LABELS[k], from: (s.presets[k] || {}).from, to: (s.presets[k] || {}).to };
+      (s.shiftTypes || []).forEach(function (t) { if (t.id === k && str(v.label, 12)) t.label = str(v.label, 12); });
     });
     if (x.week) {
       if (!x.week.length || x.week.length !== 7) fail('Нужны часы на все 7 дней');
-      s.week = x.week.map(function (d, i) {
+      var nweek = x.week.map(function (d, i) {
         var names = ['понедельник', 'вторник', 'среду', 'четверг', 'пятницу', 'субботу', 'воскресенье'];
         if (!d || !isTime(d.open) || !isTime(d.close) || d.open >= d.close) fail('Проверь часы работы в ' + names[i] + ': открытие должно быть раньше закрытия');
         var split = isTime(d.split) && d.split > d.open && d.split < d.close ? d.split : midTime(d.open, d.close);
         return { open: d.open, close: d.close, split: split };
       });
-      ['morning', 'evening', 'full'].forEach(function (k) { var t = presetTimes(db, k, '2026-11-16'); s.presets[k] = { label: s.presets[k].label, from: t.from, to: t.to }; });
+      checkShiftTypes(shiftTypes(db), nweek);
+      s.week = nweek;
+      ['morning', 'evening', 'full'].forEach(function (k) { var t = presetTimes(db, k, '2026-11-16'); if (t && s.presets[k]) s.presets[k] = { label: s.presets[k].label, from: t.from, to: t.to }; });
+    }
+    if (x.shiftTypes) {
+      var stl = normShiftTypes(db, x.shiftTypes), stIds = {}, stConv = 0;
+      stl.forEach(function (t) { stIds[t.id] = t; });
+      s.shiftTypes = stl;
+      (db.shifts || []).forEach(function (sh) { if (sh.kind !== 'custom' && !stIds[sh.kind]) { sh.kind = 'custom'; stConv++; } });
+      s.presets = s.presets || {};
+      ['morning', 'evening', 'full'].forEach(function (k) { if (stIds[k] && s.presets[k]) s.presets[k].label = stIds[k].label.slice(0, 12); });
+      return { log: 'Виды смен: ' + stl.map(function (t) { return t.label; }).join(', ') + (stConv ? ' (смен со своим временем: ' + stConv + ')' : '') };
     }
     if (x.openMin !== undefined) s.openMin = Math.round(num(x.openMin, 0, 240) || 0);
     if (x.closeMin !== undefined) s.closeMin = Math.round(num(x.closeMin, 0, 240) || 0);
@@ -3247,7 +3421,7 @@ var PICH_CORE = (function () {
   A['db.import'] = function (db, me, p) {
     needAdmin(me);
     var x = p.db;
-    if (!x || !x.staff || !x.settings || !x.ttk) fail('Это не резервная копия ПИЧ Команды');
+    if (!x || !x.staff || !x.settings || !x.ttk) fail('Это не резервная копия «Моя кофейня»');
     // свою привязку оставляем, чтобы админ не потерял доступ
     Object.keys(db).forEach(function (k) { if (k !== 'rev') delete db[k]; });
     Object.keys(x).forEach(function (k) { if (k !== 'rev' && k !== 'me') db[k] = clone(x[k]); });
@@ -3269,7 +3443,7 @@ var PICH_CORE = (function () {
     db.shifts.filter(function (s) { return s.staffId === staffId && (!o.from || s.date >= o.from) && isTime(s.from) && isTime(s.to); })
       .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.from < b.from ? -1 : 1); })
       .forEach(function (s) {
-        var label = s.kind === 'custom' ? 'Смена' : ((db.settings.presets[s.kind] || {}).label || DEFAULT_LABELS[s.kind]);
+        var label = shiftType(db, s.kind) ? shiftType(db, s.kind).label : 'Смена';
         var pl = byId(db.places || [], placeOf(db, s)) || {}, endDate = s.to <= s.from ? addDays(s.date, 1) : s.date;
         var desc = ['По плану ' + String(plannedHours(s, db)).replace('.', ',') + ' ч с открытием и уборкой'];
         if (s.hours != null) desc.push('Вписано ' + String(s.hours).replace('.', ',') + ' ч');
@@ -3304,7 +3478,7 @@ var PICH_CORE = (function () {
   return {
     newDb: newDb, view: view, apply: apply, claim: claim, salary: salary, cardState: cardState, cardUsed: cardUsed,
     findByTg: findByTg, findByPlat: findByPlat, bindPlat: bindPlat, bound: bound, isAdmin: isAdmin, isLocked: isLocked, hoursBetween: hoursBetween, plannedHours: plannedHours,
-    presetTimes: presetTimes, dayHours: dayHours, dayIndex: dayIndex, extraHours: extraHours, extraMins: extraMins, weekOf: weekOf, migrate: migrate,
+    presetTimes: presetTimes, shiftTypes: shiftTypes, shiftType: shiftType, kindLabel: kindLabel, anchorTime: anchorTime, isTime: isTime, SHIFT_ICONS: SHIFT_ICONS, SHIFT_MAX: SHIFT_MAX, dayHours: dayHours, dayIndex: dayIndex, extraHours: extraHours, extraMins: extraMins, weekOf: weekOf, migrate: migrate,
     aqsiOn: aqsiOn, aqsiCovers: aqsiCovers, aqsiReceipt: aqsiReceipt, aqsiPlace: aqsiPlace, aqsiLocal: aqsiLocal, aqsiItems: aqsiItems, aqsiSales: aqsiSales, salesReport: salesReport, planFor: planFor, revForecast: revForecast, monthSum: monthSum, dayReport: dayReport, dayReportText: dayReportText, ingKey: ingKey, ingSimilar: ingSimilar, costsImport: costsImport, recipeOf: recipeOf, ingUses: ingUses, packOf: packOf, packFor: packFor, packParts: packParts, recipeParts: recipeParts, compParts: compParts, ttkCost: ttkCost, ingList: ingList, itemMatch: itemMatch, unitCost: unitCost, costReport: costReport, menuGroups: menuGroups, abcReport: abcReport, cashierStaff: cashierStaff, staffSales: staffSales, cardSales: cardSales, cardsReport: cardsReport, daysBetween: daysBetween, payKind: payKind, isDate: isDate, CP_KINDS: CP_KINDS, CP_ACTS: CP_ACTS, cpOut: cpOut, cpFmt: cpFmt, cpNorm: cpNorm, cpTimes: cpTimes, cpEntry: cpEntry, cpChecks: cpChecks, hygOf: hygOf, medState: medState, medDue: medDue, cpIngest: cpIngest, cpMissed: cpMissed, haccpPrune: haccpPrune, haccpIssues: haccpIssues, addMonths: addMonths, daysBetween: daysBetween, LESSONS: LESSONS, SAN_BANK: SAN_BANK, toMin: toMin, aqsiDay: aqsiDay, aqsiTotals: aqsiTotals, aqsiApply: aqsiApply, findBySession: findBySession, addSession: addSession, ics: ics, findByCalKey: findByCalKey, pctForShift: pctForShift, tiersOn: tiersOn, tierPct: tierPct, choreState: choreState, cashMonth: cashMonth, CASH_OUT: CASH_OUT, CASH_IN: CASH_IN, CASH_BARISTA: CASH_BARISTA, quizBuild: quizBuild, quizLast: quizLast, genCode: genCode, placeOf: placeOf, multOf: multOf, pctFor: pctFor, revenueOf: revenueOf, salesShare: salesShare, sameDay: sameDay, overlaps: overlaps,
     monthOf: monthOf, addDays: addDays, rateFor: rateFor, genId: genId, byId: byId, clone: clone, canIssue: canIssue,
     actions: Object.keys(A)
@@ -3317,10 +3491,10 @@ if (typeof module !== 'undefined') module.exports = PICH_CORE;
 'use strict';
 // ================== НАСТРОЙКИ ==================
 // Ссылка на веб-приложение Google Apps Script (см. инструкцию). Пока пусто — работает демо-режим.
-var API_URL = 'https://script.google.com/macros/s/AKfycbyyPdC-t5qd99A3Nag4ksNuJquZjkxiAs3ZF9kGNmNOlFH9lJRyiKStZlxo22J5Q-ZE/exec';
+var API_URL = '';
 // Юзернейм бота без @ и прямая ссылка на мини-приложение — для приглашений сотрудникам.
-var BOT_NAME = 'Pichc0ffee_bot';
-var APP_LINK = 'https://t.me/Pichc0ffee_bot/desktop';
+var BOT_NAME = '';
+var APP_LINK = '';
 // ВКонтакте и MAX — необязательно. ID мини-приложения ВК и ID сообщества, от имени которого приходят уведомления.
 var VK_APP_ID = '';
 var VK_GROUP_ID = '';
@@ -3330,7 +3504,7 @@ var MAX_BOT = '';
 var WEB_URL = '';
 var YA_CLIENT_ID = '';   // ClientID приложения на oauth.yandex.ru для датчиков ХАССП (необязательно — можно вписать в приложении)
 // Когда собран этот файл — видно внизу профиля. Помогает понять, открылась ли новая версия.
-var BUILD = '25.11.2026 13:30';
+var BUILD = '29.11.2026 15:20';
 // ===============================================
 
 var C = PICH_CORE;
@@ -3585,14 +3759,10 @@ function monthBar() {
   return '<div class="monthbar"><button class="arrow l" data-a="month" data-d="-1" aria-label="Предыдущий месяц"></button><b>' + monthName(S.month) + (locked ? ' ' + I('lock') : '') + '</b><button class="arrow r" data-a="month" data-d="1" aria-label="Следующий месяц"></button></div>';
 }
 function logo(cls) {
-  var id = 'lc' + Math.random().toString(36).slice(2, 7);
-  return '<svg class="logo ' + (cls || '') + '" viewBox="0 0 100 100" aria-label="ПИЧ кофейня" role="img"><defs><clipPath id="' + id + '"><circle cx="50" cy="50" r="44"/></clipPath></defs>' +
-    '<circle cx="50" cy="50" r="49" fill="#e6a640"/><circle cx="50" cy="50" r="44.5" fill="#fffdf8"/>' +
-    '<g clip-path="url(#' + id + ')" transform="rotate(-3 50 50)"><rect x="0" y="63" width="100" height="6" fill="#e6553a"/><rect x="0" y="70" width="100" height="5" fill="#f08c3a"/><rect x="0" y="76" width="100" height="4.5" fill="#f3c0b6"/><rect x="0" y="81.5" width="100" height="5" fill="#b6d99b"/><rect x="0" y="87.5" width="100" height="14" fill="#6b6526"/></g>' +
-    '<path d="M26 17 A40 40 0 0 1 86 33" stroke="#1d1a17" stroke-width="1.6" fill="none"/>' +
-    '<text x="50" y="44" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="1000" font-size="21" fill="#1d1a17" letter-spacing="1">ПИЧ</text>' +
-    '<rect x="23" y="47" width="54" height="1.8" fill="#1d1a17"/>' +
-    '<text x="50" y="58" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="10" fill="#1d1a17">кофейня</text></svg>';
+  return '<svg class="logo ' + (cls || '') + '" viewBox="0 0 100 100" role="img" aria-label="Моя кофейня"><rect x="2" y="2" width="96" height="96" rx="28" fill="#ec9440"/>' +
+    '<ellipse cx="47" cy="80" rx="29" ry="5.5" fill="#fdf1d8" opacity=".95"/><path d="M68.5 52h3.5a8.5 8.5 0 0 1 0 17h-5.5" stroke="#fdf1d8" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<path d="M24 47h46v9a23 23 0 0 1-46 0z" fill="#fdf1d8"/><ellipse cx="47" cy="47" rx="23" ry="5" fill="#7a4423"/>' +
+    '<path d="M47 39c-1.2-1.1-13-8.2-13-16.2a6.6 6.6 0 0 1 13-1.6 6.6 6.6 0 0 1 13 1.6c0 8-11.8 15.1-13 16.2z" fill="#fdf1d8"/></svg>';
 }
 function toast(msg, kind, ms) {
   var t = document.createElement('div'); t.className = 'toast ' + (kind || ''); t.textContent = msg;
@@ -3705,7 +3875,7 @@ function sampleDb() {
     { id: 'misha', name: 'Миша', role: 'barista', rate: 280, color: '#f2a0b8' },
     { id: 'katya', name: 'Катя', role: 'barista', rate: 300, color: '#b6d99b' }
   ].map(function (x) { return Object.assign({ active: true, inSchedule: true, tgId: null, code: code(), rateHistory: [] }, x); });
-  db.shifts = []; db.money = []; db.cards = []; db.cardSeq = 0; db.settings.cafeName = 'ПИЧ'; db.places = [{ id: 'p1', name: 'ПИЧ' }]; db.revenue = []; db.settings.salesPct = 3;
+  db.shifts = []; db.money = []; db.cards = []; db.cardSeq = 0; db.settings.cafeName = 'Моя кофейня'; db.places = [{ id: 'p1', name: 'Моя кофейня' }]; db.revenue = []; db.settings.salesPct = 3;
   var team = ['anya', 'misha', 'katya'], n = daysIn(month), seq = 0;
   function add(staffId, date, kind) {
     var t = C.presetTimes(db, kind, date), sh = { id: 'd' + (++seq), staffId: staffId, date: date, kind: kind, from: t.from, to: t.to, note: '', by: 'boss', at: new Date().toISOString() };
@@ -4042,9 +4212,10 @@ function renderAll() { renderMain(); renderTabs(); if (S.sheet && S.sheet.live) 
 
 function renderTop() {
   var me = S.me, cm = curMonth(), today = todayISO();
-  var chip = '<button class="me-chip" data-a="profile" aria-label="Профиль и тема">' + ava(me, 'sm') + '<span class="n">' + esc(me.name) + '</span>' + (MODE === 'demo' ? '<span class="demo-tag">демо</span>' : '') + '</button>';
+  var chip = '<button class="me-chip" data-a="profile" aria-label="Профиль и тема">' + ava(me, 'sm') + '<span class="n">' + esc(me.name) + '</span>' + '</button>';
+  var gq = MODE === 'demo' ? '<button class="gear-btn gd-q" data-a="guideOpen" data-v="0" aria-label="Как пользоваться">?</button>' : '';
   var gear = isAdmin() ? '<button class="gear-btn' + (S.tab === 'settings' ? ' on' : '') + '" data-a="settings" aria-label="Настройки">' + I('gear') + '</button>' : '';
-  return '<div class="top">' + logo() + '<div class="ttl"><b>' + esc(S.db.settings.cafeName || 'ПИЧ') + '</b><small>' + (isAdmin() ? 'админ' : 'бариста') + '</small></div>' + gear + chip + '</div>';
+  return '<div class="top">' + (MODE === 'demo' ? '<span class="gd-logo">' + logo() + '<span class="demo-tag">демо</span></span>' : logo()) + '<div class="ttl' + (String(S.db.settings.cafeName || 'Моя кофейня').length > 10 ? ' gd-long' : '') + '"><b>' + esc(S.db.settings.cafeName || 'Моя кофейня') + '</b><small>' + (isAdmin() ? 'админ' : 'бариста') + '</small></div>' + gq + gear + chip + '</div>';
 }
 function statCells() {
   var me = S.me, cm = curMonth(), today = todayISO(), cells;
@@ -4097,7 +4268,7 @@ function vSchedule() {
   if (me.inSchedule !== false) {
     var next = S.db.shifts.filter(function (s) { return s.staffId === me.id && s.date > today; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; }).slice(0, 6);
     var nb = next.length ? '<div class="list">' + next.map(function (s) {
-      var k = KIND[s.kind];
+      var k = kindInfo(s.kind);
       return '<button class="li" data-a="shiftEdit" data-id="' + s.id + '"><span class="em-ico">' + k.em + '</span><div class="main-t"><b>' + esc(dayLong(s.date)) + '</b><small>' + esc(k.name) + ', ' + s.from + '–' + s.to + '</small></div><div class="end">' + hrs(C.plannedHours(s, S.db)) + '\u00a0ч</div></button>';
     }).join('') + '</div>' : '<div class="empty"><span class="e">' + I('cal') + '</span>Смен впереди нет. Добавь их в графике.</div>';
     out += sec('next', I('cal'), 'Мои ближайшие смены', nb);
@@ -4115,10 +4286,10 @@ function vCalendar() {
     if (S.who === 'me') {
       var mine = list.filter(function (s) { return s.staffId === me.id; });
       if (mine.length) {
-        var s = mine[0]; cls += ' ' + s.kind;
+        var s = mine[0]; cls += ' ' + kindInfo(s.kind).cls;
         var tot = 0, plan = false, miss = false;
         mine.forEach(function (x) { if (x.hours != null) tot += x.hours; else { tot += C.plannedHours(x, S.db); plan = true; if (x.date < today) miss = true; } });
-        inner += '<span class="k">' + KIND[s.kind].em + '</span><span class="h' + (plan ? ' plan' : '') + '">' + hrs(tot) + '</span>' + (miss ? '<span class="miss">' + I('warn') + '</span>' : '');
+        inner += '<span class="k">' + kindInfo(s.kind).em + '</span><span class="h' + (plan ? ' plan' : '') + '">' + hrs(tot) + '</span>' + (miss ? '<span class="miss">' + I('warn') + '</span>' : '');
       }
     } else if (list.length) {
       var anyMiss = false;
@@ -4143,7 +4314,7 @@ function vTable() {
       var date = m + '-' + pad(d);
       var sh = S.db.shifts.filter(function (s) { return s.staffId === st.id && s.date === date; });
       if (sh.length) {
-        var s = sh[0], txt, c = s.kind;
+        var s = sh[0], txt, c = kindInfo(s.kind).cls;
         if (s.hours != null) txt = hrs(sh.reduce(function (a, x) { return a + (x.hours || 0); }, 0));
         else if (s.date < today) { txt = '?'; c += ' ms'; } else { txt = hrs(C.plannedHours(s, S.db)); c += ' pl'; }
         h += '<td class="' + c + '" data-a="shiftEdit" data-id="' + s.id + '">' + txt + '</td>';
@@ -4201,7 +4372,7 @@ function payBlock(id, adminCtl) {
   }
   if (x.shifts.length) {
     h += '<h3>Смены</h3><div class="list">' + x.shifts.map(function (s) {
-      var k = KIND[s.kind], dd = dp(s.date), done = s.hours != null;
+      var k = kindInfo(s.kind), dd = dp(s.date), done = s.hours != null;
       var right = s.check ? '<div class="end" style="color:var(--muted)">—<small>на проверке</small></div>' : done ? '<div class="end">' + money(s.hours * x.rate * C.multOf(s)) + '<small>' + hrs(s.hours) + '\u00a0ч</small></div>' : '<div class="end" style="color:var(--muted)">~' + money(C.plannedHours(s, S.db) * x.rate) + '<small>' + (s.date < today ? I('warn') + ' нет часов' : 'план ' + hrs(C.plannedHours(s, S.db)) + '\u00a0ч') + '</small></div>';
       return '<button class="li" data-a="shiftEdit" data-id="' + s.id + '"><span class="em-ico">' + k.em + '</span><div class="main-t"><b>' + WD[dd.wd] + ', ' + dd.d + ' ' + MONTHS_G[dd.m - 1] + '</b><small class="wrap">' + s.from + '–' + s.to + (s.note ? ', ' + esc(s.note) : '') + shiftTags(s) + '</small></div>' + right + '</button>';
     }).join('') + '</div>';
@@ -4343,10 +4514,10 @@ function vAdmin() {
     return '<button class="li" data-a="passEdit" data-id="' + p.id + '"><span class="em-ico">' + (p.kind === 'stamp' ? I('gift') : I('ticket')) + '</span><div class="main-t"><b>' + esc(p.name) + '</b><small>' + (p.kind === 'stamp' ? 'карта гостя: ' + p.drinks + '-й в подарок' : 'по умолчанию ' + p.drinks + ' ' + plural(p.drinks, F_DRINKS) + (p.days ? ', ' + p.days + ' дней' : ', без срока')) + '</small></div></button>';
   }).join('') + '</div><button class="btn wide mt" data-a="passNew">+ Вид абонемента</button>');
   var em = C.extraMins(S.db);
-  h += sec('ad-shifts', I('clock'), 'Часы работы', '<div class="list">' + weekGroups().map(function (g) {
+  h += sec('ad-shifts', I('clock'), 'Часы работы и смены', '<div class="list">' + weekGroups().map(function (g) {
     var full = planInfo(dayOfWeekDate(g.from), g.d.open, g.d.close).total;
-    return '<div class="li"><span class="em-ico" style="font-size:15px;font-weight:900;width:auto;min-width:54px;text-align:left">' + g.label + '</span><div class="main-t"><b>' + g.d.open + '–' + g.d.close + '</b><small>пересменка в ' + g.d.split + '</small></div><div class="end">' + hrs(full) + '\u00a0ч<small>фулл</small></div></div>';
-  }).join('') + '</div><div class="note mt">' + (em.open || em.close ? 'К смене добавляется ' + (em.open ? mins(em.open) + ' на открытие' : '') + (em.open && em.close ? ' и ' : '') + (em.close ? mins(em.close) + ' на уборку' : '') + '.' : 'Время на открытие и уборку не добавляется.') + '</div><button class="btn wide mt" data-a="presets">Изменить часы работы</button>');
+    return '<div class="li"><span class="em-ico" style="font-size:15px;font-weight:900;width:auto;min-width:54px;text-align:left">' + g.label + '</span><div class="main-t"><b>' + g.d.open + '–' + g.d.close + '</b><small>пересменка в ' + g.d.split + '</small></div><div class="end">' + hrs(full) + '\u00a0ч<small>весь день</small></div></div>';
+  }).join('') + '</div><div class="note mt">' + (em.open || em.close ? 'К смене добавляется ' + (em.open ? mins(em.open) + ' на открытие' : '') + (em.open && em.close ? ' и ' : '') + (em.close ? mins(em.close) + ' на уборку' : '') + '.' : 'Время на открытие и уборку не добавляется.') + '</div><button class="btn wide mt" data-a="presets">Изменить часы работы</button>' + stBlock());
   var t = function (key, label, sub) { return '<button class="tog' + (s[key] ? ' on' : '') + '" data-a="perm" data-k="' + key + '"><div><b>' + label + '</b><div class="hint">' + sub + '</div></div><span class="sw"></span></button>'; };
   h += sec('ad-perm', I('lock'), 'Права бариста', t('baristaCanIssueCards', 'Оформлять и продлевать абонементы', 'Иначе это можешь делать только ты') + t('baristaCanEditOthers', 'Менять чужие смены', 'Например, чтобы подменить коллегу в графике') +
     '<div class="mt"><b>Отменить свою отметку напитка можно</b><div class="chips mt">' + [0, 10, 30, 60].map(function (m) { return '<button class="chip' + (s.undoMinutes === m ? ' on' : '') + '" data-a="undoMin" data-v="' + m + '">' + (m ? 'в течение ' + m + ' мин' : 'нельзя') + '</button>'; }).join('') + '</div></div>');
@@ -4367,7 +4538,7 @@ function navFor(tab) {
   return n;
 }
 function vToday() {
-  var me = S.me, today = todayISO(), hm = hmNow(), h = '', inSched = me.inSchedule !== false;
+  var me = S.me, today = todayISO(), hm = hmNow(), h = MODE === 'demo' ? guideBanner() : '', inSched = me.inSchedule !== false;
   var mine = S.db.shifts.filter(function (s) { return s.staffId === me.id && s.date === today; });
   if (isAdmin()) h += todayAttention(today);
   if (inSched) h += sec('t-shift', I('cup'), 'Моя смена', myShiftBody(today, mine), dayShort(today));
@@ -4382,7 +4553,7 @@ function vToday() {
 function myShiftBody(today, mine) {
   var me = S.me, b;
   if (mine.length) b = '<div class="list">' + mine.map(function (s) {
-    var k = KIND[s.kind];
+    var k = kindInfo(s.kind);
     return '<div class="li"><span class="em-ico">' + k.em + '</span><div class="main-t"><b>' + s.from + '–' + s.to + '</b><small class="wrap">' + esc(k.name) + ', ' + (s.hours != null ? 'вписано ' + hrs(s.hours) + ' ч' : 'по плану ' + hrs(C.plannedHours(s, S.db)) + ' ч') + '</small></div>' +
       '<button class="btn sm ' + (s.hours == null ? 'main' : '') + '" data-a="shiftEdit" data-id="' + s.id + '">' + (s.hours == null ? 'Вписать часы' : 'Изменить') + '</button></div>';
   }).join('') + '</div>';
@@ -4453,7 +4624,7 @@ function vMenu() {
 // ===== Настройки (шестерёнка) =====
 var SET_GROUPS = [
   ['g-team', 'team', 'Команда и права', ['ad-team', 'ad-perm'], 'сотрудники, коды входа, права бариста'],
-  ['g-cafe', 'shop', 'Кофейня, часы и точки', ['ad-cafe', 'ad-shifts', 'ad-places'], 'название, часы работы, точки'],
+  ['g-cafe', 'shop', 'Кофейня, часы и точки', ['ad-cafe', 'ad-shifts', 'ad-places'], 'название, часы работы, виды смен, точки'],
   ['g-money', 'cash', 'Деньги и касса', ['ad-sales', 'ad-aqsi', 'ad-dayrep', 'ad-export'], 'процент с продаж, касса aQsi, итоги дня, выгрузка'],
   ['g-haccp', 'shield', 'ХАССП', ['hc-req', 'hc-cps', 'hc-ya', 'hc-set'], 'точки контроля, датчики, сроки медкнижек'],
   ['g-menu', 'book', 'Меню и аттестация', ['ad-quiz'], 'тест по меню и свои вопросы'],
@@ -4470,7 +4641,7 @@ function vSettings() {
     var right = g[0] === 'g-haccp' ? (haccpOn() ? ((hs().ya || {}).lastErr ? '!' : '') : 'выкл') : g[0] === 'g-money' ? ((S.db.settings.aqsi || {}).lastErr ? '!' : C.aqsiOn(S.db) ? 'касса вкл' : '') : (parts[0].right || '');
     return navRow(g[0], I(g[1]), g[2], right, g[4]);
   }).join('');
-  return '<div class="page-h"><button class="back" data-a="pageBack" aria-label="Назад"></button><div class="pt"><b>Настройки</b><small>' + esc(S.db.settings.cafeName || 'ПИЧ') + '</small></div></div>' + rows;
+  return '<div class="page-h"><button class="back" data-a="pageBack" aria-label="Назад"></button><div class="pt"><b>Настройки</b><small>' + esc(S.db.settings.cafeName || 'Моя кофейня') + '</small></div></div>' + rows;
 }
 // ===== ХАССП =====
 var CP_ICON = { temp: 'thermo', hum: 'drop', co2: 'air' };
@@ -4768,7 +4939,7 @@ SHEETS.lessonEdit = function (a) {
 SHEETS.day = function (a) {
   var list = shiftsOn(a.date), today = todayISO();
   var rows = list.map(function (s) {
-    var st = staff(s.staffId) || { name: '?' }, k = KIND[s.kind], ed = canEditShift(s.staffId, s.date);
+    var st = staff(s.staffId) || { name: '?' }, k = kindInfo(s.kind), ed = canEditShift(s.staffId, s.date);
     var hs = s.hours != null ? hrs(s.hours) + '\u00a0ч' : (s.date < today ? '<span class="minus">' + I('warn') + ' нет часов</span>' : 'план ' + hrs(C.plannedHours(s, S.db)) + '\u00a0ч');
     var inner = ava(st, 'lg') + '<div class="main-t"><b>' + esc(st.name) + '</b><small class="wrap">' + k.em + ' ' + esc(k.name) + ', ' + s.from + '–' + s.to + (s.note ? ', ' + esc(s.note) : '') + shiftTags(s) + '</small></div><div class="end">' + hs + '</div>';
     return ed ? '<button class="li" data-a="shiftEdit" data-id="' + s.id + '">' + inner + '</button>' : '<div class="li">' + inner + '</div>';
@@ -4795,8 +4966,8 @@ SHEETS.shift = function (a) {
   if (s.check) h += '<div class="warn" style="margin-bottom:12px">' + I('warn') + ' <b>Вторая смена в этот день.</b> ' + (isAdmin() ? 'Её поставил сам сотрудник. Пока ты не подтвердишь, она не считается в зарплату.' : 'Она ждёт проверки админа и пока не считается в зарплату.') + '</div>';
   h += '<label class="field"><span>Дата</span><input class="in" type="date" name="date" value="' + s.date + '" data-in="shDate"></label>';
   if (multi()) h += '<div class="field"><span>Точка</span><div class="chips">' + places().map(function (pl) { return '<button class="chip' + (pl.id === C.placeOf(S.db, s) ? ' on' : '') + '" data-a="pickHidden" data-n="placeId" data-v="' + pl.id + '">' + esc(pl.name) + '</button>'; }).join('') + '</div><input type="hidden" name="placeId" value="' + esc(C.placeOf(S.db, s)) + '"></div>';
-  h += '<div class="field"><span>Смена</span><div class="kinds">' + ['morning', 'evening', 'full', 'custom'].map(function (k) {
-    return '<button class="kind' + (s.kind === k ? ' on' : '') + '" data-a="pickKind" data-v="' + k + '"><span class="em-ico">' + KIND[k].em + '</span><div><b>' + esc(k === 'custom' ? 'Своё' : pr[k].label) + '</b><small data-sub="' + k + '">' + kindSub(k, s.date) + '</small></div></button>';
+  h += '<div class="field"><span>Смена</span><div class="kinds">' + C.shiftTypes(S.db).map(function (t) { return t.id; }).concat(['custom']).map(function (k) {
+    return '<button class="kind' + (s.kind === k ? ' on' : '') + '" data-a="pickKind" data-v="' + k + '"><span class="em-ico">' + kindInfo(k).em + '</span><div><b>' + esc(k === 'custom' ? 'Своё' : kindInfo(k).name) + '</b><small data-sub="' + k + '">' + kindSub(k, s.date) + '</small></div></button>';
   }).join('') + '</div><input type="hidden" name="kind" value="' + s.kind + '"><div class="hint" id="dayhrs" style="margin-top:6px">' + dayHrsText(s.date) + '</div></div>';
   h += '<div class="row"><label class="field grow"><span>С</span><input class="in" type="time" name="from" value="' + s.from + '" data-in="shTime"></label><label class="field grow"><span>До</span><input class="in" type="time" name="to" value="' + s.to + '" data-in="shTime"></label></div>';
   var hv = s.hours == null ? '' : hrs(s.hours);
@@ -5368,15 +5539,15 @@ SHEETS.passEdit = function (a) {
 
 SHEETS.presets = function () {
   var s = S.db.settings, pr = s.presets, w = C.weekOf(S.db), em = C.extraMins(S.db);
-  var h = shHead('Часы работы', 'Отсюда берётся время смен «Утро», «Вечер» и «Фулл»');
+  var h = shHead('Часы работы', 'Отсюда берётся время смен, которые привязаны к открытию, пересменке и закрытию');
   h += '<div class="hrs-grid"><span></span><span>Открытие</span><span>Закрытие</span><span>Пересменка</span>';
   w.forEach(function (d, i) {
     h += '<b' + (i > 4 ? ' class="we"' : '') + '>' + WD[i] + '</b><input class="in" type="time" name="w' + i + '_open" value="' + d.open + '" aria-label="' + WD_FULL[i] + ', открытие"><input class="in" type="time" name="w' + i + '_close" value="' + d.close + '" aria-label="' + WD_FULL[i] + ', закрытие"><input class="in" type="time" name="w' + i + '_split" value="' + d.split + '" aria-label="' + WD_FULL[i] + ', пересменка">';
   });
-  h += '</div><div class="hint" style="margin:6px 0 14px">Утро — с открытия до пересменки, вечер — с пересменки до закрытия.</div>';
+  h += '</div><div class="hint" style="margin:6px 0 14px">Пересменка — когда одна смена передаёт кофейню другой. Какие смены от чего считаются — в «Видах смен».</div>';
   h += '<div class="row"><label class="field grow"><span>На открытие смены, мин</span><input class="in" name="openMin" inputmode="numeric" value="' + em.open + '"></label><label class="field grow"><span>На уборку, мин</span><input class="in" name="closeMin" inputmode="numeric" value="' + em.close + '"></label></div>';
-  h += '<div class="hint" style="margin:-4px 0 14px">Время на открытие получает тот, кто открывает кофейню, на уборку — кто закрывает. В фулл — оба.</div>';
-  h += '<div class="field"><span>Названия смен</span><div class="row">' + ['morning', 'evening', 'full'].map(function (k) { return '<input class="in grow" name="' + k + '_label" maxlength="12" value="' + esc(pr[k].label) + '" aria-label="' + KIND[k].name + '">'; }).join('') + '</div></div>';
+  h += '<div class="hint" style="margin:-4px 0 14px">Время на открытие получает тот, кто открывает кофейню, на уборку — кто закрывает. Если смена на весь день — оба.</div>';
+  h += '<button class="btn wide" data-a="stOpen" style="margin-bottom:14px">' + I('clock') + ' Виды смен: ' + esc(C.shiftTypes(S.db).map(function (t) { return t.label; }).join(', ')) + '</button>';
   h += '<label class="field"><span>Быстрые причины премий (каждая с новой строки)</span><textarea class="in" name="bonus">' + esc(s.bonusPresets.join('\n')) + '</textarea></label>';
   return h + '<button class="btn main wide big" data-a="presetsSave">Сохранить</button>';
 };
@@ -5397,6 +5568,7 @@ SHEETS.profile = function () {
   h += '<h3>Тема оформления</h3><div class="themes">' + THEMES.filter(function (t) { return !t.group; }).map(themeBtn).join('') + '</div>';
   h += '<h3>Темы со своим характером</h3><div class="themes">' + THEMES.filter(function (t) { return t.group === 'brand'; }).map(themeBtn).join('') + '</div><div class="hint mt">Тема сохраняется на этом телефоне и не меняется у остальных.</div>';
   if (MODE === 'demo') {
+    h += '<h3>Гайд и подключение</h3><button class="btn main wide" data-a="guideOpen" data-v="1">Как пользоваться приложением</button><button class="btn wide mt" data-a="guideApplyOpen">Сколько стоит и как подключить</button>';
     h += '<h3>Демо: смотреть как</h3><div class="box"><div class="list">' + Demo.db.staff.filter(function (x) { return x.active !== false; }).map(function (x) {
       return '<button class="li" data-a="demoSet" data-id="' + x.id + '">' + ava(x, 'lg') + '<div class="main-t"><b>' + esc(x.name) + '</b><small>' + (x.role === 'admin' ? 'админ' : 'бариста') + '</small></div>' + (x.id === S.me.id ? '<span class="badge green">сейчас</span>' : '') + '</button>';
     }).join('') + '</div></div>';
@@ -6246,8 +6418,9 @@ H.who = function (d) { S.who = d.v; renderAll(); };
 H.day = function (d) { openSheet('day', { date: d.date }, true); };
 
 function shiftDraft(staffId, date) {
-  var today = todayISO(), t = presetFor('full', date);
-  return { staffId: staffId, date: date, kind: 'full', from: t.from, to: t.to, hours: date < today ? planInfo(date, t.from, t.to).total : null, note: '' };
+  var today = todayISO(), stl = C.shiftTypes(S.db), k = (stl.filter(function (x) { return x.from === 'open' && x.to === 'close'; })[0] || stl[0] || {}).id, t = k && presetFor(k, date);
+  if (!t) { var dh = C.dayHours(S.db, date); k = 'custom'; t = { from: dh.open, to: dh.close }; }
+  return { staffId: staffId, date: date, kind: k, from: t.from, to: t.to, hours: date < today ? planInfo(date, t.from, t.to).total : null, note: '' };
 }
 H.shiftNew = function (d) {
   var who = isAdmin() && S.me.inSchedule === false ? (schedStaff(S.month)[0] || {}).id : S.me.id;
@@ -6696,7 +6869,7 @@ H.passSave = function () { var a = S.sheet.args; if (act('passType.save', { item
 H.passDel = function () { var id = S.sheet.args.item.id; ask('Удалить этот вид абонемента?', 'Удалить', function () { if (act('passType.delete', { id: id })) closeSheet(); }); };
 H.presets = function () { openSheet('presets', {}); };
 H.presetsSave = function () {
-  var pr = {}; ['morning', 'evening', 'full'].forEach(function (k) { pr[k] = { label: v(k + '_label') }; });
+  var pr;
   var week = []; for (var i = 0; i < 7; i++) week.push({ open: v('w' + i + '_open'), close: v('w' + i + '_close'), split: v('w' + i + '_split') });
   if (act('settings.save', { settings: { presets: pr, week: week, openMin: v('openMin'), closeMin: v('closeMin'), bonusPresets: v('bonus').split('\n') } })) { toast('Часы работы сохранены', 'ok'); closeSheet(); }
 };
@@ -6753,7 +6926,7 @@ document.addEventListener('toggle', function (e) { var t = e.target; if (t.match
 // ---------- вход ----------
 function showGate(kind, msg) {
   document.getElementById('tabs').innerHTML = ''; document.getElementById('tabs').style.display = 'none';
-  var h = '<div class="gate">' + logo() + '<div class="brand">ПИЧ Команда</div><div class="tag">мини-приложение для команды кофейни</div>';
+  var h = '<div class="gate">' + logo() + '<div class="brand">Моя кофейня</div><div class="tag">мини-приложение для команды кофейни</div>';
   if (kind === 'loading') h += '<div class="spin"></div><div class="note">Загружаю данные…</div>';
   else if (kind === 'code') h += '<div class="sec"><b style="font-size:20px">Вход в команду</b><p class="note">Введи код, который тебе прислал админ. Это нужно сделать один раз.</p><input class="in code-in" id="code" maxlength="8" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" placeholder="••••••"><button class="btn main wide big mt" data-a="claim">Войти</button><div class="note mt" id="code-err" style="color:var(--red)"></div>' + (otherPlats().length ? '<p class="hint mt">Уже пользуешься приложением в ' + joinRu(otherPlats().map(function (p) { return PLAT_IN[p]; }), 'или') + '? Открой его там, нажми на своё имя вверху и получи код для входа — он подойдёт и здесь.</p>' : '') + '</div>';
   else if (kind === 'web') h += '<div class="sec"><b style="font-size:20px">Вход в веб-версию</b><p class="note">Открой «' + esc(document.title) + '» в ' + platsWord() + ', нажми на своё имя вверху → «' + (platsList().length > 1 ? 'Вход с других устройств' : 'Веб-версия') + '» и получи код. Он действует 10 минут.</p>' + (msg ? '<div class="warn" style="margin-bottom:12px">' + esc(msg) + '</div>' : '') + '<input class="in" id="wcode" placeholder="XXXX-XXXX" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="12" style="text-align:center;font-size:22px;letter-spacing:.12em;font-weight:800"><div class="err" id="wcode-err" style="color:var(--red);min-height:20px;margin:6px 0"></div><button class="btn main wide big" data-a="webLogin">Войти</button><p class="hint mt">Сотрудник ещё не в команде? Сначала войди в приложение в ' + platsWord() + ' по коду от админа.</p></div>';
@@ -6788,6 +6961,354 @@ function setupTelegram() {
   try { TGW.BackButton.onClick(function () { if (S.sheet && S.sheet.args && S.sheet.args.back) back(); else if (S.sheet) closeSheet(); else H.pageBack(); }); } catch (e) {}
 }
 
+// ===== Виды смен: своё количество, названия, значки и время =====
+var KIND_CUSTOM = { em: I('clock'), name: 'Своё время', cls: 'custom' };
+function kindInfo(k) {
+  var t = C.shiftType(S.db, k);
+  return t ? { em: I(t.icon || 'clock'), name: t.label, cls: 'k' + ((+t.c || 0) % 8) } : KIND_CUSTOM;
+}
+var ST_ANCH = { open: 'открытие', split: 'пересменка', close: 'закрытие' };
+function stEdge(a, from) { return ST_ANCH[a] ? (from ? 'с ' : 'до ') + { open: 'открытия', split: 'пересменки', close: 'закрытия' }[a] : (from ? 'с ' : 'до ') + a; }
+function stDesc(t) { return stEdge(t.from, true) + ' ' + stEdge(t.to, false); }
+function stToday(t) { var p = C.presetTimes(S.db, t.id, todayISO()); return p ? 'сегодня ' + p.from + '–' + p.to : ''; }
+// Как вид смены ложится на дни недели: группы дней с одинаковым временем
+function stWeek(t) {
+  var w = C.weekOf(S.db), out = [];
+  w.forEach(function (d, i) {
+    var f = C.anchorTime(t.from, d), e = C.anchorTime(t.to, d), last = out[out.length - 1];
+    if (last && last.f === f && last.e === e) last.to = i; else out.push({ from: i, to: i, f: f, e: e });
+  });
+  return out.map(function (g) {
+    var bad = !(C.isTime(t.from) && C.isTime(t.to)) && g.f >= g.e;
+    var date = dayOfWeekDate(g.from), tot = bad ? 0 : planInfo(date, g.f, g.e).total;
+    return { label: g.from === g.to ? WD[g.from] : WD[g.from] + '–' + WD[g.to], f: g.f, e: g.e, bad: bad, h: tot };
+  });
+}
+var ST_TPL = [
+  { name: 'Утро, вечер и фулл', list: [{ id: 'morning', label: 'Утро', icon: 'sun', from: 'open', to: 'split', c: 0 }, { id: 'evening', label: 'Вечер', icon: 'moon', from: 'split', to: 'close', c: 1 }, { id: 'full', label: 'Фулл', icon: 'star', from: 'open', to: 'close', c: 2 }] },
+  { name: '1-я и 2-я смена', list: [{ id: 'morning', label: '1-я смена', icon: 'sun', from: 'open', to: 'split', c: 0 }, { id: 'evening', label: '2-я смена', icon: 'moon', from: 'split', to: 'close', c: 1 }] },
+  { name: 'Утро, день и вечер', list: [{ id: 'morning', label: 'Утро', icon: 'sun', from: 'open', to: '13:00', c: 0 }, { id: 'day', label: 'День', icon: 'cup', from: '11:00', to: '17:00', c: 3 }, { id: 'evening', label: 'Вечер', icon: 'moon', from: '15:00', to: 'close', c: 1 }] },
+  { name: 'Одна смена на весь день', list: [{ id: 'full', label: 'Смена', icon: 'star', from: 'open', to: 'close', c: 2 }] }
+];
+function stRow(t, i, edit) {
+  var body = '<span class="em-ico st-ico ' + kindInfo(t.id).cls + '">' + I(t.icon || 'clock') + '</span><div class="main-t"><b>' + esc(t.label) + '</b><small class="wrap">' + esc(stDesc(t)) + (stToday(t) ? ' · ' + stToday(t) : '') + '</small></div>';
+  if (!edit) return '<div class="li">' + body + '</div>';
+  return '<div class="st-row"><button class="li grow" data-a="stEdit" data-i="' + i + '">' + body + '<span class="end">' + I('pencil') + '</span></button>' +
+    (i > 0 ? '<button class="st-up" data-a="stUp" data-i="' + i + '" aria-label="Поднять выше">↑</button>' : '<span class="st-up st-up-x"></span>') + '</div>';
+}
+// Блок в настройках, под часами работы
+function stBlock() {
+  return '<div class="st-h">Виды смен</div><div class="list">' + C.shiftTypes(S.db).map(function (t, i) { return stRow(t, i, false); }).join('') +
+    '<div class="li"><span class="em-ico st-ico custom">' + I('clock') + '</span><div class="main-t"><b>Своё время</b><small class="wrap">любое время — указывается при постановке смены</small></div></div></div>' +
+    '<button class="btn wide mt" data-a="stOpen">Настроить виды смен</button>';
+}
+SHEETS.shiftTypes = function () {
+  var list = C.shiftTypes(S.db);
+  var h = shHead('Виды смен', 'Из них выбирают, когда ставят смену в график');
+  h += '<div class="st-list">' + list.map(function (t, i) { return stRow(t, i, true); }).join('') + '</div>';
+  if (list.length < C.SHIFT_MAX) h += '<button class="btn wide mt" data-a="stEdit" data-i="new">+ Добавить вид смены</button>';
+  else h += '<div class="hint mt">Видов смен может быть не больше ' + C.SHIFT_MAX + '.</div>';
+  h += '<div class="note mt">Кроме этих видов, смену всегда можно поставить на своё время.</div>';
+  h += '<h3>Быстро настроить</h3><div class="chips st-tpl">' + ST_TPL.map(function (tp, i) { return '<button class="chip" data-a="stTpl" data-i="' + i + '">' + esc(tp.name) + '</button>'; }).join('') + '</div>';
+  h += '<div class="hint mt">Уже поставленные смены сохраняют своё время. Если удалить вид смены, его смены останутся в графике как «Своё время».</div>';
+  return h + '<button class="btn wide mt2" data-a="stDone">Готово</button>';
+};
+SHEETS.shiftType = function (a) {
+  var t = a.t, isNew = a.i === 'new';
+  var h = shHead(isNew ? 'Новый вид смены' : 'Вид смены', isNew ? 'Название, значок и время' : esc(t.label));
+  h += '<label class="field"><span>Название</span><input class="in" name="stLabel" maxlength="16" placeholder="Например: 1-я смена" value="' + esc(t.label) + '"></label>';
+  h += '<div class="field"><span>Значок</span><div class="icon-pick st-icons">' + C.SHIFT_ICONS.map(function (ic) { return '<button class="' + (t.icon === ic ? 'on' : '') + '" data-a="stIcon" data-v="' + ic + '" aria-label="' + ic + '">' + I(ic) + '</button>'; }).join('') + '</div></div>';
+  var edge = function (key, opts, label) {
+    var cur = t[key], fixed = !ST_ANCH[cur];
+    return '<div class="field"><span>' + label + '</span><div class="chips st-tpl">' + opts.map(function (o) { return '<button class="chip' + (cur === o ? ' on' : '') + '" data-a="stEdgeSet" data-k="' + key + '" data-v="' + o + '">' + ST_ANCH[o].charAt(0).toUpperCase() + ST_ANCH[o].slice(1) + '</button>'; }).join('') +
+      '<button class="chip' + (fixed ? ' on' : '') + '" data-a="stEdgeSet" data-k="' + key + '" data-v="time">Своё время</button></div>' +
+      (fixed ? '<input class="in mt st-time" type="time" name="st_' + key + '" value="' + esc(cur) + '" data-ch="stTime" data-k="' + key + '">' : '') + '</div>';
+  };
+  h += edge('from', ['open', 'split'], 'Начало');
+  h += edge('to', ['split', 'close'], 'Конец');
+  h += '<div class="box st-prev"><div class="note" style="margin-bottom:6px">Как получится по дням недели</div>' + stWeek(t).map(function (g) {
+    return '<div class="st-day' + (g.bad ? ' bad' : '') + '"><b>' + g.label + '</b><span>' + g.f + '–' + g.e + '</span><span class="end">' + (g.bad ? 'конец раньше начала' : hrs(g.h) + ' ч') + '</span></div>';
+  }).join('') + '<div class="hint mt">Часы — с открытием и уборкой, если смена открывает или закрывает кофейню. Открытие, пересменка и закрытие берутся из часов работы.</div></div>';
+  h += '<button class="btn main wide big mt" data-a="stSave">Сохранить</button>';
+  if (!isNew && C.shiftTypes(S.db).length > 1) h += '<button class="btn danger wide mt" data-a="stDel">Удалить вид смены</button>';
+  return h;
+};
+function stSaveList(list, msg) {
+  if (act('settings.save', { settings: { shiftTypes: list } })) { if (msg) toast(msg, 'ok'); return true; }
+  return false;
+}
+H.stOpen = function () {
+  if (!isAdmin()) { toast('Виды смен настраивает админ'); return; }
+  openSheet('shiftTypes', { back: S.sheet && S.sheet.type === 'presets' ? S.sheet : null });
+};
+H.stDone = function () { back(); };
+H.stEdit = function (d) {
+  var list = C.shiftTypes(S.db), isNew = d.i === 'new';
+  if (isNew && list.length >= C.SHIFT_MAX) return;
+  var t = isNew ? { id: '', label: '', icon: C.SHIFT_ICONS.filter(function (ic) { return !list.some(function (x) { return x.icon === ic; }); })[0] || 'clock', from: 'open', to: 'close' } : C.clone(list[+d.i]);
+  openSheet('shiftType', { i: isNew ? 'new' : +d.i, t: t, back: S.sheet });
+  if (isNew) setTimeout(function () { var el = document.querySelector('#sheet [name=stLabel]'); if (el) el.focus(); }, 150);
+};
+H.stIcon = function (d) { var a = S.sheet.args; a.t.label = v('stLabel'); a.t.icon = d.v; renderSheet(); };
+H.stEdgeSet = function (d) {
+  var a = S.sheet.args, t = a.t; t.label = v('stLabel');
+  if (d.v === 'time') { if (!ST_ANCH[t[d.k]]) return; t[d.k] = C.anchorTime(t[d.k], C.dayHours(S.db, todayISO())); }
+  else t[d.k] = d.v;
+  renderSheet();
+};
+CH.stTime = function (el) { var a = S.sheet.args; a.t.label = v('stLabel'); if (C.isTime(el.value)) { a.t[el.dataset.k] = el.value; renderSheet(); } };
+H.stSave = function () {
+  var a = S.sheet.args, t = a.t; t.label = String(v('stLabel')).trim();
+  if (!t.label) { toast('Дай смене название'); return; }
+  ['from', 'to'].forEach(function (k) { var el = document.querySelector('#sheet [name=st_' + k + ']'); if (el && C.isTime(el.value)) t[k] = el.value; });
+  var list = C.clone(C.shiftTypes(S.db));
+  if (a.i === 'new') list.push(t); else list[a.i] = t;
+  if (stSaveList(list, a.i === 'new' ? 'Добавил смену «' + t.label + '»' : 'Сохранено')) back();
+};
+H.stDel = function () {
+  var a = S.sheet.args, list = C.clone(C.shiftTypes(S.db)), t = list[a.i];
+  var n = S.db.shifts.filter(function (s) { return s.kind === t.id; }).length;
+  ask('Удалить вид смены «' + t.label + '»?' + (n ? ' ' + n + ' ' + plural(n, ['смена', 'смены', 'смен']) + ' в графике останутся со своим временем.' : ''), 'Удалить', function () {
+    list.splice(a.i, 1);
+    if (stSaveList(list, 'Удалил смену «' + t.label + '»')) back();
+  });
+};
+H.stUp = function (d) {
+  var i = +d.i, list = C.clone(C.shiftTypes(S.db)); if (i < 1) return;
+  var x = list[i]; list[i] = list[i - 1]; list[i - 1] = x;
+  stSaveList(list); haptic('light');
+};
+H.stTpl = function (d) {
+  var tp = ST_TPL[+d.i];
+  ask('Поставить виды смен «' + tp.name + '»? Уже поставленные смены сохранят своё время.', 'Поставить', function () { stSaveList(C.clone(tp.list), 'Виды смен: ' + tp.name.toLowerCase()); });
+};
+
+// ===== Гайд по демо: зачем приложение, как пользоваться, как подключить (только в демо) =====
+var GUIDE_TG = 'pichsvyaz';
+var GUIDE_URL = 'https://t.me/' + GUIDE_TG;
+// Кассы: aQsi подключена; у остальных есть открытый API — подключаем по запросу; любая онлайн-касса — через ОФД
+var GUIDE_POS = {
+  ready: ['aQsi'],
+  api: ['Эвотор', 'iiko', 'r_keeper', 'Quick Resto', 'МойСклад', 'Контур.Маркет', 'Saby Presto', 'Дримкас', 'АТОЛ Sigma'],
+  ofd: ['ОФД.ру', 'Первый ОФД', 'Платформа ОФД', 'Контур.ОФД', 'Saby ОФД', 'ОФД-Я']
+};
+function guidePosHtml() {
+  var chips = function (list, cls) { return '<div class="gd-chips">' + list.map(function (n) { return '<span class="gd-chip' + (cls ? ' ' + cls : '') + '">' + n + '</span>'; }).join('') + '</div>'; };
+  return '<div class="gd-pos"><b>Какие кассы подключаем</b>' +
+    '<div class="gd-pr"><span class="gd-pt">Работает сейчас</span>' + chips(GUIDE_POS.ready, 'on') + '</div>' +
+    '<div class="gd-pr"><span class="gd-pt">По запросу — у этих систем есть открытый API</span>' + chips(GUIDE_POS.api) + '</div>' +
+    '<div class="gd-pr"><span class="gd-pt">Любая другая онлайн-касса — через оператора фискальных данных (ОФД), если у него есть API</span>' + chips(GUIDE_POS.ofd) + '</div>' +
+    '<small class="gd-note">Напишите в заявке, какая у вас касса и ОФД, — скажем, как и когда подключим.</small></div>';
+}
+var GUIDE_STEPS = [
+  { em: 'cup', t: 'Это «Моя кофейня»', body:
+    '<p>Приложение для команды кофейни прямо в Telegram: <b>график, зарплата, выручка, журналы ХАССП и абонементы</b> — в одном месте вместо таблиц, калькулятора и бумажных журналов.</p>' +
+    '<p>Это демо. Данные выдуманные, нажимать можно всё — ничего не сломается, а изменения видите только вы.</p>' },
+  { em: 'shop', t: 'Кому и зачем', body:
+    '<p>Для владельца небольшой кофейни — <b>1–3 точки, 2–15 бариста</b> — который сам ведёт график, считает зарплату и отвечает перед проверками.</p>' +
+    '<ul class="gd-ul"><li><b>Ничего не нужно устанавливать</b> — приложение открывается кнопкой в Telegram, на компьютере — в браузере.</li>' +
+    '<li><b>Данные остаются у вас</b> — всё хранится в вашей Google-таблице.</li>' +
+    '<li><b>Сделано в живой кофейне</b> — приложение работает в кофейне ПИЧ и выросло из её задач.</li></ul>' },
+  { em: 'coin', t: 'Зарплата и часы считаются сами', body:
+    '<p>Вы ставите смены в графике, бариста после смены вписывает часы — и приложение само считает зарплату: <b>часы × ставка + процент с выручки + премии − вычеты</b>.</p>' +
+    '<p><b>Смены — как заведено у вас:</b> утро и вечер, 1-я и 2-я, «Подмога» с 12 до 16 — до 8 видов со своими названиями и временем.</p>' +
+    '<p>У каждого видно, сколько начислено, выплачено и <b>сколько осталось получить</b>, и прогноз на конец месяца. Не вписанные часы не попадут в зарплату — приложение напомнит.</p>',
+    show: [['график смен', 'sched'], ['виды смен', 'stypes'], ['где вписать часы', 'hours'], ['зарплату команды', 'pay']] },
+  { em: 'thermo', t: 'ХАССП без бумаги', body:
+    '<p>Проверки холодильников и витрин по времени и норме: если замер вне нормы, бариста записывает, что сделал. <b>Допуск к смене, сроки медкнижек, уроки и тест по санминимуму</b> — тоже здесь.</p>' +
+    '<p>Пропущенная проверка или истекающая медкнижка — сообщение в Telegram. Датчики Яндекс Умного дома записывают температуру сами. Ненужные требования выключаются.</p>',
+    show: [['проверки сегодня', 'haccp']] },
+  { em: 'chart', t: 'Деньги и отчёты', body:
+    '<p>С кассы <b>выручка и продажи приходят сами</b>; без кассы выручку вносит бариста на смене. Расходы — с фото чека.</p>' +
+    '<ul class="gd-ul"><li><b>Итоги месяца</b> с планом и прогнозом и <b>итоги дня</b> вечером в Telegram.</li>' +
+    '<li><b>Себестоимость</b> каждого напитка: состав, закупочные цены, стаканы и крышки, фудкост.</li>' +
+    '<li><b>ABC-анализ меню</b>, <b>загрузка по часам</b> против графика, продажи по бариста.</li></ul>' + guidePosHtml(),
+    show: [['отчёты', 'reports'], ['конструктор себестоимости', 'cost']] },
+  { em: 'ticket', t: 'Абонементы и меню', body:
+    '<p>Абонемент на любое число напитков или карта «каждый N-й в подарок»: бариста находит гостя по имени или телефону и <b>отмечает напиток в одно нажатие</b>. Видно, кто давно не заходил и что скоро сгорит.</p>' +
+    '<p>ТТК с объёмами 250/350/450 и фото-эталоном, <b>тест по меню</b> для новичков.</p>',
+    show: [['абонементы', 'cards'], ['ТТК и обучение', 'menu']] },
+  { em: 'team', t: 'Каждый видит своё', body:
+    '<p>Вы — админ: видите всё и решаете, что можно команде. Бариста видит <b>свои смены, свою зарплату и ТТК</b>.</p>' +
+    '<p>Вход по коду-приглашению, уволенный сотрудник теряет доступ одной кнопкой.</p>',
+    show: [['приложение глазами бариста', 'barista']] },
+  { em: 'heart', t: 'Дизайн под вашу кофейню', body: function () { return guideLooksHtml(); },
+    show: [['как это выглядит в приложении', 'design']] },
+  { em: 'spark', t: 'Как подключить и сколько стоит', apply: true }
+];
+var GUIDE_SHOW = {
+  sched: { tab: 'schedule', sel: '[data-sec="cal"], .cal, .tbl-wrap', tip: 'График смен. Нажмите на день, чтобы поставить смену: свой вид смены или любое время.' },
+  stypes: { run: function () { if (!isAdmin()) { toast('Виды смен настраивает админ — вернитесь к админу в профиле'); return; } H.tab({ v: 'schedule' }); setTimeout(function () { H.stOpen(); }, 380); }, tip: 'Виды смен: сколько их, как называются, во сколько начинаются и кончаются. Есть шаблоны — «1-я и 2-я смена», «Утро, день и вечер».' },
+  hours: { tab: 'today', sel: '[data-sec="t-shift"]', tip: 'Здесь бариста видит свою смену. После неё появляется «Вписать часы» — и смена попадает в зарплату.' },
+  pay: { tab: 'money', sel: '[data-sec="payteam"], .nav-row[data-v="payteam"]', tip: 'Зарплата команды: у каждого начислено, выплачено и сколько осталось получить.' },
+  haccp: { tab: 'today', sel: '[data-sec="hc-checks"], .nav-row[data-v="hc-checks"]', tip: 'Проверки ХАССП на сегодня. Ниже — журналы проверок и допуска, медкнижки команды.' },
+  reports: { tab: 'money', sel: '.rep-h', tip: 'Отчёты владельца: итоги месяца и дня, себестоимость, загрузка по часам, ABC-анализ, бариста, абонементы.' },
+  cost: { run: function () { H.tab({ v: 'money' }); setTimeout(function () { H.costMenuOpen(); }, 380); }, tip: 'Конструктор себестоимости: найдите напиток, поменяйте количество в составе — себестоимость пересчитается сразу.' },
+  cards: { tab: 'cards', sel: '[data-a="cardNew"]', tip: 'Здесь оформляют абонемент, а ниже — все гости: найти по имени или телефону и отметить напиток.' },
+  menu: { tab: 'menu', sel: '#main .seg, #main .search', tip: 'ТТК с поиском и объёмами. Рядом — обучение и тест по меню для команды.' },
+  design: { tab: 'today', sel: '.top', tip: 'Так выбранная тема выглядит на всех экранах. Сменить её можно в профиле — нажмите на имя справа вверху. У каждого сотрудника своя.' },
+  barista: { run: function () { H.demoWho(); }, tip: 'Выберите бариста — и увидите приложение его глазами. Вернуться к админу можно здесь же.' }
+};
+var GUIDE = { last: 0 };
+// Примеры оформления: вымышленные кофейни в разных темах
+var GUIDE_LOOKS = [
+  { th: 'latte', name: 'Зерно', who: 'уютная у дома' },
+  { th: 'espresso', name: 'Полночь', who: 'кофе до ночи' },
+  { th: 'apron', name: 'Зелёный угол', who: 'эко и выпечка' },
+  { th: 'mono', name: 'Чёрный', who: 'спешелти-бар' },
+  { th: 'banana', name: 'Подсолнух', who: 'яркая семейная' },
+  { th: 'ios', name: 'Кофе с собой', who: 'точка у метро' }
+];
+function guideLookCard(l) {
+  var th = themeOf(l.th), cur = curTheme();
+  var st = '--b:' + th.bg + ';--p:' + th.panel + ';--a:' + th.accent + ';--t:' + th.text + (th.font ? ';--f:' + th.font : '') + (th.r ? ';--r:' + th.r : '') + (th.rb ? ';--rb:' + th.rb : '');
+  return '<button class="gd-look' + (cur === th.id ? ' on' : '') + '" data-a="guideTheme" data-v="' + th.id + '" aria-label="Тема ' + esc(th.name) + '">' +
+    '<span class="gd-lk" style="' + esc(st) + '"><span class="gd-lkh"><i>' + I('cup') + '</i><b>' + esc(l.name) + '</b></span>' +
+    '<span class="gd-lkc"><small>Моя смена</small><b>08:00–14:00</b><em>Вписать часы</em></span>' +
+    '<span class="gd-lkc gd-lks"><b>42 300 ₽</b><small>выручка сегодня</small></span></span>' +
+    '<span class="gd-lkcap"><b>«' + esc(l.name) + '»</b><small>' + esc(l.who) + ' · ' + esc(th.name) + '</small></span></button>';
+}
+function guideLooksHtml() {
+  var nm = S.db.settings.cafeName || '';
+  return '<p>Приложение выглядит как ваша кофейня: <b>ваше название в шапке и ' + THEMES.length + ' тем оформления</b> — от уютной «Капучино» до строгой «Синей сетки». Тему каждый сотрудник выбирает себе на своём телефоне.</p>' +
+    '<div class="gd-looks">' + GUIDE_LOOKS.map(guideLookCard).join('') + '</div>' +
+    '<div class="hint mt">Нажмите на пример — тема сразу поменяется во всём демо. Названия кофеен придуманы для примера.</div>' +
+    '<label class="field mt"><span>Примерьте название своей кофейни</span><div class="row" style="gap:8px"><input class="in grow" name="gdCafe" maxlength="30" autocomplete="off" placeholder="Например: Ромашка" value="' + esc(nm === 'Моя кофейня' ? '' : nm) + '"><button class="btn" data-a="guideCafe">Примерить</button></div></label>';
+}
+H.guideTheme = function (d) {
+  H.setTheme(d);   // тема может включаться через View Transition чуть позже — отметку ставим сразу
+  document.querySelectorAll('#sheet .gd-look').forEach(function (b) { b.classList.toggle('on', b.dataset.v === d.v); });
+  toast('Тема «' + themeOf(d.v).name + '» — так выглядит всё приложение', 'ok');
+};
+H.guideCafe = function () {
+  var n = String(v('gdCafe') || '').trim();
+  if (!n) { toast('Впишите название кофейни'); return; }
+  if (!isAdmin()) { toast('Название меняет админ — вернитесь к админу в профиле'); return; }
+  if (act('settings.save', { settings: { cafeName: n } })) { if (S.sheet && S.sheet.type === 'guide') renderSheet(); toast('Готово — посмотрите на шапку приложения', 'ok'); }
+};
+// Цены — меняются здесь
+var GUIDE_PRICE = {
+  sub: 2490, subMore: 1490, turnkey: 19900,
+  packs: [
+    { t: 'Команда', v: 'команду', p: 4900, d: 'сотрудники, ставки и процент с выручки, первый график смен' },
+    { t: 'Меню и гости', v: 'меню и гостей', p: 6900, d: 'ТТК с фото-эталонами, тест по меню, виды абонементов и перенос действующих гостей' },
+    { t: 'ХАССП', v: 'ХАССП', p: 6900, d: 'точки контроля и нормы, медкнижки, уроки и тест по санминимуму' },
+    { t: 'Себестоимость', v: 'себестоимость', p: 6900, d: 'закупочные цены, состав напитков, стаканы, крышки и упаковка' }
+  ]
+};
+function gdRub(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+function guideApplyHtml() {
+  var P = GUIDE_PRICE, sum = P.packs.reduce(function (a, k) { return a + k.p; }, 0);
+  return '<p>Подключение — <b>за один день</b>. Поддержка — <b>каждый день с 8:00 до 20:00</b> в Telegram.</p>' +
+    '<div class="gd-tier"><div class="gd-th"><b>Подключение</b><span class="gd-sum">' + gdRub(P.sub) + '<small>в месяц за точку</small></span></div>' +
+    '<p>Приложение в вашем Telegram и вашей Google-таблице, приглашения команде, помощь с подключением кассы и поддержка. Сотрудников, меню и остальное заводите сами — так же, как в демо.</p>' +
+    '<small class="gd-note">Каждая следующая точка — ' + gdRub(P.subMore) + ' в месяц.</small></div>' +
+    '<div class="gd-tier hot"><span class="gd-tag">Настроим всё за вас</span><div class="gd-th"><b>Подключение под ключ</b><span class="gd-sum">+' + gdRub(P.turnkey) + '<small>один раз, плюс подписка</small></span></div>' +
+    '<p>Всё из «Подключения», и все процессы настраиваем мы: ' + P.packs.map(function (k) { return k.v; }).join(', ').replace(/, ([^,]*)$/, ' и $1') + '. Вам остаётся открыть смену.</p>' +
+    '<small class="gd-note">По отдельности эти пакеты стоят ' + gdRub(sum) + '.</small></div>' +
+    '<div class="gd-price"><b>Пакеты под ключ по отдельности</b><p>Один раз, к любой подписке. Можно взять только нужные и докупить позже.</p>' +
+    P.packs.map(function (k) { return '<div class="gd-pk"><div><b>' + k.t + '</b><small>' + k.d + '</small></div><span class="gd-pp">' + gdRub(k.p) + '</span></div>'; }).join('') +
+    '<small class="gd-note">ХАССП — это настройка проверок и журналов в приложении; разработка документа-программы ХАССП не входит.</small></div>' +
+    '<ol class="gd-ol mt"><li><b>Оставьте заявку</b> в Telegram — @' + GUIDE_TG + '. Напишите, что выбрали, название кофейни, сколько точек и бариста и какая у вас касса.</li>' +
+    '<li><b>Подключение</b>: приложение заработает в вашем Telegram и вашей Google-таблице, команда получит приглашения. Под ключ — заодно настроим выбранное.</li>' +
+    '<li><b>Первая смена в приложении</b> — уже на следующий день.</li></ol>' +
+    '<a class="btn main wide big mt" data-ln="apply" href="' + GUIDE_URL + '" target="_blank" rel="noopener">' + I('spark') + ' Оставить заявку</a>' +
+    '<button class="btn wide mt" data-a="guideCopy">Скопировать текст заявки</button>' +
+    '<div class="gd-req mt" hidden><textarea class="in" rows="7" readonly>' + esc(guideReqText()) + '</textarea></div>' +
+    '<div class="hint mt">По кнопке откроется чат @' + GUIDE_TG + ', а текст заявки скопируется — останется вставить и дописать.</div>';
+}
+function guideReqText() {
+  return 'Здравствуйте! Посмотрел демо «Моей кофейни» и хочу подключить её у себя.\n' +
+    'Что берём: подключение / под ключ / пакеты: ' + GUIDE_PRICE.packs.map(function (k) { return k.t; }).join(', ') + '\n' +
+    'Кофейня и город: \nТочек и бариста: \nКасса и ОФД (aQsi, Эвотор, iiko… или нет кассы): ';
+}
+// копирование только из нажатия (так требуют Telegram и просмотрщик артефактов); не вышло — показываем текст, чтобы скопировать вручную
+function guideCopyText(silent) {
+  var text = guideReqText(), done = false;
+  function ok() { done = true; if (!silent) toast('Текст заявки скопирован — вставьте его в чат', 'ok'); else setTimeout(function () { toast('Текст заявки скопирован — вставьте его в чат', 'ok'); }, 300); }
+  function fail() {
+    if (done) return;
+    try { var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); var r = document.execCommand('copy'); ta.remove(); if (r) { ok(); return; } } catch (e) {}
+    if (silent) return;
+    var box = document.querySelector('#sheet .gd-req');
+    if (box) { box.hidden = false; var t2 = box.querySelector('textarea'); if (t2) { t2.focus(); t2.select(); } }
+    toast('Не получилось скопировать — выделите текст ниже', 'ok');
+  }
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(ok, fail); return; } } catch (e) {}
+  fail();
+}
+SHEETS.guide = function (a) {
+  var n = GUIDE_STEPS.length, i = Math.max(0, Math.min(n - 1, a.i || 0)), st = GUIDE_STEPS[i];
+  var h = shHead(i === 0 ? 'Добро пожаловать' : 'Гайд · ' + i + ' из ' + (n - 1), '«Моя кофейня» — демо');
+  h += '<div class="gd-dots" role="tablist">' + GUIDE_STEPS.map(function (s, k) { return '<button class="' + (k === i ? 'on' : k < i ? 'was' : '') + '" data-a="guideGo" data-v="' + k + '" aria-label="Шаг ' + (k + 1) + '"></button>'; }).join('') + '</div>';
+  h += '<div class="gd-card"><div class="gd-ico">' + I(st.em) + '</div><h2>' + st.t + '</h2>' + (st.apply ? guideApplyHtml() : typeof st.body === 'function' ? st.body() : st.body) + '</div>';
+  if (st.show) h += '<div class="gd-show">' + st.show.map(function (s) { return '<button class="btn wide" data-a="guideShow" data-v="' + s[1] + '">Показать ' + s[0] + '</button>'; }).join('') + '</div>';
+  if (i === 0) h += '<button class="btn main wide big mt" data-a="guideGo" data-v="1">Как пользоваться — 2 минуты</button><div class="row mt" style="gap:8px"><button class="btn grow" data-a="guideLater">Посмотрю сам</button><button class="btn grow" data-a="guideGo" data-v="' + (n - 1) + '">Цены и подключение</button></div>';
+  else h += '<div class="row mt gd-nav" style="gap:8px"><button class="btn grow" data-a="guideGo" data-v="' + (i - 1) + '">Назад</button>' + (i < n - 1 ? '<button class="btn main grow" data-a="guideGo" data-v="' + (i + 1) + '">Дальше</button>' : '<button class="btn grow" data-a="guideLater">Смотреть демо</button>') + '</div>';
+  return h;
+};
+H.guideOpen = function (d) { guideTipOff(); openSheet('guide', { i: d && d.v != null && d.v !== '' ? +d.v : 0 }); };
+H.guideApplyOpen = function () { H.guideOpen({ v: GUIDE_STEPS.length - 1 }); };
+H.guideGo = function (d) { if (!S.sheet || S.sheet.type !== 'guide') return; S.sheet.args.i = +d.v; GUIDE.last = +d.v; renderSheet(); var sc = document.querySelector('#sheet .pn'); if (sc) sc.scrollTop = 0; };
+H.guideLater = function () { closeSheet(); };
+H.guideCopy = function () { guideCopyText(); };
+// «Показать»: закрыть гайд, открыть нужный экран и подсветить место; внизу — подсказка и возврат в гайд
+H.guideShow = function (d) {
+  var s = GUIDE_SHOW[d.v]; if (!s) return;
+  GUIDE.last = S.sheet && S.sheet.type === 'guide' ? S.sheet.args.i : GUIDE.last;
+  if (S.page) S.page = null;
+  closeSheet();
+  setTimeout(function () {
+    if (s.run) s.run(); else if (S.tab !== s.tab) H.tab({ v: s.tab }); else renderAll();
+    if (s.sel) setTimeout(function () { guideSpot(s.sel); }, 520);
+    guideTip(s.tip);
+  }, 280);
+};
+function guideSpot(sel) {
+  var el = document.querySelector('#main ' + sel.split(', ').join(', #main ')) || document.querySelector(sel); if (!el) return;
+  try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) { el.scrollIntoView(); }
+  el.classList.remove('gd-spot'); void el.offsetWidth; el.classList.add('gd-spot');
+}
+function guideTip(text) {
+  var el = document.getElementById('gd-tip');
+  if (!el) { el = document.createElement('div'); el.id = 'gd-tip'; document.body.appendChild(el); }
+  el.innerHTML = '<p>' + text + '</p><div class="row" style="gap:8px"><button class="btn sm main grow" data-a="guideBack">Вернуться в гайд</button><button class="btn sm" data-a="guideTipX">Понятно</button></div>';
+  el.className = 'on';
+}
+function guideTipOff() { var el = document.getElementById('gd-tip'); if (el) el.className = ''; }
+H.guideBack = function () { guideTipOff(); H.guideOpen({ v: GUIDE.last }); };
+H.guideTipX = function () { guideTipOff(); };
+H.guideBannerX = function () { try { localStorage.setItem('pich_demo_guide_bn', '0'); } catch (e) {} renderAll(); toast('Гайд всегда под кнопкой «?» вверху', 'ok'); };
+function guideBanner() {
+  var off = false; try { off = localStorage.getItem('pich_demo_guide_bn') === '0'; } catch (e) {}
+  if (off) return '';
+  return '<div class="gd-banner"><button class="x" data-a="guideBannerX" aria-label="Скрыть">✕</button><b>Как пользоваться и зачем это нужно</b><small>Гайд за 2 минуты — с показом прямо в приложении</small><div class="row" style="gap:8px;margin-top:10px"><button class="btn sm main grow" data-a="guideOpen" data-v="1">Открыть гайд</button><button class="btn sm grow" data-a="guideApplyOpen">Цены и подключение</button></div></div>';
+}
+// Кнопка заявки — обычная ссылка; в Telegram открываем чат штатно. Текст заявки копируется заранее.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('[data-ln="apply"]'); if (!a) return;
+  guideCopyText(true); try { Stats.hit('guideApply'); } catch (x) {}
+  try { if (PLAT === 'tg' && TGW && TGW.openTelegramLink) { e.preventDefault(); TGW.openTelegramLink(GUIDE_URL); } } catch (x) {}
+}, true);
+// Первый запуск: гайд сам; подсказку о жестах (на телефоне) — когда гайд закрыт
+function guideFirstRun() {
+  try { Object.assign(STAT_LABELS, { guideOpen: 'Гайд: открыть', guideGo: 'Гайд: шаг', guideShow: 'Гайд: показать', guideBack: 'Гайд: вернуться', guideTipX: 'Гайд: понятно', guideLater: 'Гайд: посмотрю сам', guideCopy: 'Гайд: копировать заявку', guideApplyOpen: 'Гайд: цены и подключение', guideBannerX: 'Гайд: скрыть баннер', guideTheme: 'Гайд: примерить тему', guideCafe: 'Гайд: примерить название', guideApply: 'Гайд: заявка в Telegram' }); } catch (e) {}
+  var seen = false; try { seen = !!localStorage.getItem('pich_demo_guide'); localStorage.setItem('pich_demo_guide', '1'); } catch (e) {}
+  if (!seen) setTimeout(function () { if (!S.sheet) H.guideOpen({ v: 0 }); }, 500);
+  var seenG = false; try { seenG = !!localStorage.getItem('pich_demo_hint_g'); } catch (e) {}
+  if (seenG || !('ontouchstart' in window || navigator.maxTouchPoints > 0)) return;
+  // показываем, только когда гайд и окна закрыты уже 2,5 с подряд — не посреди «Показать в приложении»
+  var tries = 0, calm = Date.now(), wait = function () {
+    if (++tries > 1200) return;
+    if (S.sheet || document.querySelector('#gd-tip.on')) calm = Date.now();
+    if (Date.now() - calm < 2500) { setTimeout(wait, 500); return; }
+    try { localStorage.setItem('pich_demo_hint_g', '1'); } catch (e) {}
+    toast('Вкладки листаются свайпом влево-вправо. В графике задержите палец на календаре — и листайте месяцы.', 'ok', 6500);
+  };
+  if (seen) calm = Date.now() - 1600;
+  setTimeout(wait, seen ? 900 : 1500);
+}
+
 function boot() {
   setupTelegram();
   applyTheme(curTheme());
@@ -6798,8 +7319,7 @@ function boot() {
   }
   if (MODE === 'demo') {
     Demo.init(); setData(Demo.view()); document.getElementById('tabs').style.display = ''; renderAll();
-    var seen = false; try { seen = !!localStorage.getItem('pich_demo_hint'); localStorage.setItem('pich_demo_hint', '1'); } catch (e) {}
-    if (!seen) setTimeout(function () { toast('Это демо: данные вымышленные и хранятся только на этом устройстве. Нажми на имя справа вверху, чтобы посмотреть глазами бариста.', 'ok', 7000); }, 600);
+    guideFirstRun();
     return;
   }
   showGate('loading');
